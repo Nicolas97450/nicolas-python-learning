@@ -1,0 +1,2 @@
+# Dépendances — à compléter au fil du parcours
+# S5+ : requests, httpx, pandas, pydantic, anthropic
